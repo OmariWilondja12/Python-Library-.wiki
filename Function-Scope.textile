@@ -1,0 +1,46 @@
+Local scope:
+A variable created inside a function belongs to the local scope of that function, and can only be used inside that function.
+
+
+def last_name():
+   fname="Wilondja"
+   print(name)
+last_name()
+
+The function Last_name() defines a local variable name with the value "Wilondja" and then prints it. When you call the function last_name(), it will output "Wilondja" to the console. 
+
+
+def myfunc():
+ x = 300
+ def myinnerfunc():
+   print(x)
+ myinnerfunc()
+
+
+myfunc()
+
+myfunc() is defined, which initializes the local variable x with a value of 300.
+myinnerfunc() is defined inside of myfunc().
+myinnerfunc() contains a print statement that prints the value of the x variable.
+myinnerfunc() is called from within myfunc().
+When myinnerfunc() is called, it looks for the variable x in its local scope. It does not find it, so it looks for it in the scope of its enclosing function, myfunc().
+Global Scope
+A variable created outside of a function is global and can be used by anyone
+
+x = 300
+
+
+def myfunc():
+ print(x)
+
+
+myfunc()
+
+
+print(x)
+
+
+The global variable x is assigned the value of 300.
+The function myfunc() is defined and it prints the value of x which is 300.
+The myfunc() function is called and it prints the value of x.
+The value of x is still 300 and it is printed using the print() function outside the function.
